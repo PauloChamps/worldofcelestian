@@ -2,10 +2,12 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="shortcut icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="apple-touch-icon" href="../../logo-celestian.svg">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="../../main.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="../Imagens_outras/icon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Sedan+SC&family=Vollkorn+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
     <title>Caelith — o Cavaleiro do Eclipse | World of Celestian</title>
 <meta property="og:title" content="Caelith — o Cavaleiro do Eclipse | World of Celestian">
@@ -24,28 +26,33 @@
         <img src="../Imagens_banners/banner01.jpg" alt="Banner" class="banner" />
     </header>
     
-    <!--MENU PRINCIPAL-->
-    <center>
-        <nav id="menu-h">
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul>
-                <li><a href="../../index.html">H O M E</a></li>
-                <li><a href="../../sobre.html">H I S T Ó R I A</a></li>
-                <li><a href="../../reinos.html">R E I N O S</a></li>
-                <li><a href="../../bestiario.html">B O S S</a></li>
-                <li><a href="../../itens.html">C A R T A S - M Á G I C A S</a></li>
-                <li><a href="../../loja.html">L O J A</a></li>
-                <li><a href="../../contato.html">A J U D A</a></li>
-            </ul>
-            <!-- Botão de Busca -->
-            <div class="btn-buscar">
-                <form action="search.php" method="post">
-                    <label for="search" style="color: white; font-family: 'Sedan SC';">Buscar Cartas:</label>
-                    <input type="search" id="search" name="search">
-                </form>
-            </div>
-        </nav>
-    </center>
+    <!-- Menu Principal -->
+<nav class="nav">
+  <div class="container">
+      <div class="logo">
+        <a href="../../index.html" aria-label="World of Celestian"></a>
+      </div>
+      <div id="mainListDiv" class="main_list">
+          <ul class="navlinks">
+            <li class="nav-item"><a class="nav-link" href="../../index.html">HOME <span class="menu-icon" data-icon="HOME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../campanhas.html">CAMPANHAS <span class="menu-icon" data-icon="HQ"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../rpg.html">RPG <span class="menu-icon" data-icon="RPG"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../Map.html">MAPA DO MUNDO <span class="menu-icon" data-icon="MAPA DO MUNDO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../reinos.html">REINOS <span class="menu-icon" data-icon="REINOS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../personagens.html">PERSONAGENS <span class="menu-icon" data-icon="PERSONAGENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../bestiario.html">BESTIÁRIO <span class="menu-icon" data-icon="BESTIÁRIO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../itens.html">ITENS <span class="menu-icon" data-icon="ITENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../tcg_game.html">TCG - GAME <span class="menu-icon" data-icon="TCG - GAME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../loja.html">LOJA <span class="menu-icon" data-icon="LOJA"></span></a></li>
+          </ul>
+      </div>
+      <span class="navTrigger">
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+      </span>
+  </div>
+</nav>
     <script src="../search.js"></script>
 
 
@@ -66,6 +73,13 @@
 <p style="font-family: 'Vollkorn SC';">A espada de Caelith, Crepúsculo, fere mais quanto menos luz houver, e o seu escudo absorve magia de luz e devolve-a como escuridão sólida. Durante um eclipse, Caelith torna-se praticamente imparável — e absolutamente aterrorizado, porque é quando a voz do pacto lhe fala mais alto.</p>
 <h2 style="font-family: 'Vollkorn SC';">Reino e facção</h2>
 <p style="font-family: 'Vollkorn SC';">Noctharis usa-o como símbolo e como aviso; Solária finge que ele morreu, mas os paladinos mais velhos ainda deixam uma vela acesa por ele no Templo da Luz, sem assinatura. Lucas, o paladino do Templo da Justiça, foi seu irmão de armas e é a única pessoa que ainda o chama pelo nome antigo.</p>
+
+<div class="woc-lore-extra">
+<h2 style="font-family: 'Vollkorn SC', serif;">Curiosidades</h2>
+<p style="font-family: 'Vollkorn SC', serif;">Caelith foi o paladino mais jovem de Solária e o mais rápido a cair: no eclipse, fez um pacto com a escuridão para salvar os seus homens. Solária finge que ele morreu, mas os paladinos mais velhos ainda deixam uma vela acesa por ele no Templo da Luz, sem assinatura.</p>
+<h2 style="font-family: 'Vollkorn SC', serif;">Território</h2>
+<p style="font-family: 'Vollkorn SC', serif;">A fronteira de Noctharis, onde é símbolo e aviso, e onde a espada Crepúsculo fere mais quanto menos luz houver.</p>
+</div>
 <h2 style="font-family: 'Vollkorn SC';">Gancho de campanha</h2>
 <p style="font-family: 'Vollkorn SC';">Gancho de campanha: um eclipse fora de qualquer calendário aproxima-se e Caelith procura aventureiros que o acorrentoem — literalmente — durante a escuridão total, porque da última vez acordou longe de onde adormeceu, com sangue na espada que não era dele.</p>
 <p style="font-family: 'Vollkorn SC';">Ver também: <a href="../paginas-sombrios/umbraon.html">Umbraon</a> · Reino: <a href="../../paginas-territorios/reino-noctharis.html">Noctharis</a> · <a href="../personagens-sombrios.html">Todos os personagens</a></p>
