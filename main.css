@@ -1945,3 +1945,13 @@ nav.nav{background:linear-gradient(180deg,rgba(0,0,0,.88),rgba(0,0,0,.55) 70%,rg
 nav.nav .navlinks a,nav.nav .nav-link{color:#fff!important;text-shadow:0 1px 4px #000,0 0 8px rgba(0,0,0,.9)}
 .woc-logo-text{display:inline-block;color:#c1121f;font-family:'Sedan SC',serif;font-weight:700;font-size:15px;line-height:1.05;letter-spacing:1px;text-align:center;text-shadow:0 1px 3px #000,0 0 10px rgba(193,18,31,.45);padding:6px 4px}
 .logo a{text-decoration:none}
+
+
+/* World of Celestian - topo (26/12/2026) */
+.woc-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.nav div.logo{top:18px!important;left:28px!important;line-height:1!important}
+.nav .woc-logo-text{display:inline-block;white-space:nowrap;color:#c1121f;font-family:'Sedan SC',serif;font-size:19px;font-weight:700;letter-spacing:.06em;line-height:1;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+.nav div.logo a{color:#c1121f}
+nav.nav{background:linear-gradient(to bottom,rgba(0,0,0,.78),rgba(0,0,0,0))}
+.nav div.main_list ul li a{text-shadow:0 1px 5px rgba(0,0,0,.95)}
+@media screen and (max-width:1024px){.nav div.logo{display:block!important;top:16px!important;left:16px!important}.nav .woc-logo-text{font-size:16px}}
