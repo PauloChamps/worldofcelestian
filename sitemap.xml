@@ -176,6 +176,26 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.odespertardosreinos.com.br/paginas-rpg/ficha-bruxa-dos-pesadelos.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.odespertardosreinos.com.br/paginas-rpg/ficha-aiden-guardiao-de-solaria.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.odespertardosreinos.com.br/paginas-rpg/livro-de-regras.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.odespertardosreinos.com.br/paginas-rpg/ficha-paul-arqueiro-das-florestas.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.odespertardosreinos.com.br/campanhas.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
