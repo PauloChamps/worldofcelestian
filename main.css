@@ -1955,3 +1955,27 @@ nav.nav .navlinks a,nav.nav .nav-link{color:#fff!important;text-shadow:0 1px 4px
 nav.nav{background:linear-gradient(to bottom,rgba(0,0,0,.78),rgba(0,0,0,0))}
 .nav div.main_list ul li a{text-shadow:0 1px 5px rgba(0,0,0,.95)}
 @media screen and (max-width:1024px){.nav div.logo{display:block!important;top:16px!important;left:16px!important}.nav .woc-logo-text{font-size:16px}}
+
+/* === World of Celestian: menu alinhado + logo nova (26/12/2026) === */
+.nav{height:auto;min-height:65px;line-height:normal;padding-top:10px;padding-bottom:10px}
+nav .container,.nav .container{max-width:1440px;margin-left:auto!important;margin-right:auto!important;padding-left:20px;padding-right:20px;display:flex;align-items:center;justify-content:space-between;gap:18px;box-sizing:border-box}
+.nav div.logo{position:static;flex:0 0 auto;margin:0!important;line-height:1}
+.nav div.logo a{display:block;width:176px;height:66px;font-size:0;color:transparent;background:url("logo-celestian.svg") center center/contain no-repeat}
+.nav div.logo a .woc-logo-text{display:none!important}
+.nav div.main_list{float:none;height:auto;margin-left:auto}
+.nav div.main_list ul{height:auto;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.nav div.main_list ul li{height:auto;padding-right:.85rem}
+.nav div.main_list ul li:last-child{padding-right:0}
+.nav div.main_list ul li a{line-height:1.4;font-size:14px}
+.logo-container img{content:url("logo-celestian.svg")}
+@media screen and (max-width:1280px) and (min-width:1025px){
+  .nav div.logo a{width:140px;height:54px}
+  .nav div.main_list ul li a{font-size:12.5px}
+  .nav div.main_list ul li{padding-right:.55rem}
+}
+@media screen and (max-width:1024px){
+  nav .container,.nav .container{display:block;padding-left:16px;padding-right:16px}
+  .nav div.logo{display:block!important;position:absolute;top:10px;left:16px;margin:0!important}
+  .nav div.logo a{width:128px;height:48px}
+  .nav div.main_list{margin-left:0}
+}
