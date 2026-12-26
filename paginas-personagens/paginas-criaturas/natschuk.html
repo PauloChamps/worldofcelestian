@@ -2,10 +2,12 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="shortcut icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="apple-touch-icon" href="../../logo-celestian.svg">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="../../main.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="../Imagens_outras/icon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Sedan+SC&family=Vollkorn+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
     <title>Natschuk — o Urso das Neves Eternas | World of Celestian</title>
 <meta property="og:title" content="Natschuk — o Urso das Neves Eternas | World of Celestian">
@@ -24,28 +26,33 @@
         <img src="../Imagens_banners/banner01.jpg" alt="Banner" class="banner" />
     </header>
     
-    <!--MENU PRINCIPAL-->
-    <center>
-        <nav id="menu-h">
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul>
-                <li><a href="../../index.html">H O M E</a></li>
-                <li><a href="../../sobre.html">H I S T Ó R I A</a></li>
-                <li><a href="../../reinos.html">R E I N O S</a></li>
-                <li><a href="../../bestiario.html">B O S S</a></li>
-                <li><a href="../../itens.html">C A R T A S - M Á G I C A S</a></li>
-                <li><a href="../../loja.html">L O J A</a></li>
-                <li><a href="../../contato.html">A J U D A</a></li>
-            </ul>
-            <!-- Botão de Busca -->
-            <div class="btn-buscar">
-                <form action="search.php" method="post">
-                    <label for="search" style="color: white; font-family: 'Sedan SC';">Buscar Cartas:</label>
-                    <input type="search" id="search" name="search">
-                </form>
-            </div>
-        </nav>
-    </center>
+    <!-- Menu Principal -->
+<nav class="nav">
+  <div class="container">
+      <div class="logo">
+        <a href="../../index.html" aria-label="World of Celestian"></a>
+      </div>
+      <div id="mainListDiv" class="main_list">
+          <ul class="navlinks">
+            <li class="nav-item"><a class="nav-link" href="../../index.html">HOME <span class="menu-icon" data-icon="HOME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../campanhas.html">CAMPANHAS <span class="menu-icon" data-icon="HQ"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../rpg.html">RPG <span class="menu-icon" data-icon="RPG"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../Map.html">MAPA DO MUNDO <span class="menu-icon" data-icon="MAPA DO MUNDO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../reinos.html">REINOS <span class="menu-icon" data-icon="REINOS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../personagens.html">PERSONAGENS <span class="menu-icon" data-icon="PERSONAGENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../bestiario.html">BESTIÁRIO <span class="menu-icon" data-icon="BESTIÁRIO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../itens.html">ITENS <span class="menu-icon" data-icon="ITENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../tcg_game.html">TCG - GAME <span class="menu-icon" data-icon="TCG - GAME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../loja.html">LOJA <span class="menu-icon" data-icon="LOJA"></span></a></li>
+          </ul>
+      </div>
+      <span class="navTrigger">
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+      </span>
+  </div>
+</nav>
     <script src="../search.js"></script>
 
 
@@ -66,6 +73,13 @@
 <p style="font-family: 'Vollkorn SC';">A sua força derruba muralhas de madeira como quem afasta cortinas, o hálito congela água em pleno verão e o rugido, dizem os xamãs de Gor&#x27;Vhaal, faz avalanches mudarem de direção. A pele é tão espessa que flechas comuns ficam presas no pelo como carrapatos embaraçados.</p>
 <h2 style="font-family: 'Vollkorn SC';">Reino e facção</h2>
 <p style="font-family: 'Vollkorn SC';">Gor&#x27;Vhaal considera-o uma força da natureza com estatuto de chefe honorário; Gromm, o orc mais temido de Korgard, é o único que já lutou com ele e viveu para contar — e conta a história sempre de maneira diferente. Os anões de Khaz&#x27;Varn, por sua vez, pagam bem por qualquer aviso de que ele acordou.</p>
+
+<div class="woc-lore-extra">
+<h2 style="font-family: 'Vollkorn SC', serif;">Curiosidades</h2>
+<p style="font-family: 'Vollkorn SC', serif;">Os orcs de Korgard leem os sinais do sono de Natschuk: rios a correr ao contrário por um dia e cães que se recusam a ladrar. Gromm é o único que lutou com ele e viveu — e conta a história sempre de maneira diferente.</p>
+<h2 style="font-family: 'Vollkorn SC', serif;">Território</h2>
+<p style="font-family: 'Vollkorn SC', serif;">Os glaciares das terras altas de Gor'Vhaal, onde dorme uma vez por geração e acorda com fome de aldeia inteira.</p>
+</div>
 <h2 style="font-family: 'Vollkorn SC';">Gancho de campanha</h2>
 <p style="font-family: 'Vollkorn SC';">Gancho de campanha: alguém roubou o sino de bronze que os xamãs tocam para o manter a dormir, e Natschuk começou a remexer-se sob o glaciar. Os aventureiros têm de recuperar o sino — ou arranjar comida suficiente para uma negociação.</p>
 <p style="font-family: 'Vollkorn SC';">Ver também: <a href="../paginas-orcs/gromm.html">Gromm</a> · Reino: <a href="../../paginas-territorios/reino-gorvhaal.html">Gor&#x27;Vhaal</a> · <a href="../personagens-criaturas.html">Todos os personagens</a></p>

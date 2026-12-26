@@ -2,10 +2,12 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="shortcut icon" type="image/svg+xml" href="../../logo-celestian.svg">
+    <link rel="apple-touch-icon" href="../../logo-celestian.svg">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="../../main.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="../Imagens_outras/icon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Sedan+SC&family=Vollkorn+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
     <title>ELARA</title>
 <meta property="og:title" content="ELARA">
@@ -35,29 +37,33 @@
         </div>
     </header>
     
-<!--MENU PRINCIPAL-->
-<center>
-    <nav id="menu-h">
-        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-        <ul>
-            <li><a href="../../index.html">H O M E</a></li>
-            <li><a href="../../sobre.html">H I S T Ó R I A</a></li>
-            <li><a href="../../reinos.html">R E I N O S</a></li>
-            <li><a href="../../bestiario.html">B O S S</a></li>
-            <li><a href="../../itens.html">C A R T A S - M Á G I C A S</a></li>
-            <li><a href="../../loja.html">L O J A</a></li>
-            <li><a href="../../contato.html">A J U D A</a></li>
-        </ul>
-       <!-- Botão de Busca -->
-     <div class="btn-buscar">
-            <form action="search.php" method="post">
-                <label for="search" style="color: white; font-family: 'Sedan SC';">Buscar Cartas:</label>
-                <input type="search" id="search" name="search">
-                <!--<button type="submit" class="btn btn-buscar">Buscar Cartas</button>-->
-            </form>
-        </div>
-    </nav>
-</center>
+<!-- Menu Principal -->
+<nav class="nav">
+  <div class="container">
+      <div class="logo">
+        <a href="../../index.html" aria-label="World of Celestian"></a>
+      </div>
+      <div id="mainListDiv" class="main_list">
+          <ul class="navlinks">
+            <li class="nav-item"><a class="nav-link" href="../../index.html">HOME <span class="menu-icon" data-icon="HOME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../campanhas.html">CAMPANHAS <span class="menu-icon" data-icon="HQ"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../rpg.html">RPG <span class="menu-icon" data-icon="RPG"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../Map.html">MAPA DO MUNDO <span class="menu-icon" data-icon="MAPA DO MUNDO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../reinos.html">REINOS <span class="menu-icon" data-icon="REINOS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../personagens.html">PERSONAGENS <span class="menu-icon" data-icon="PERSONAGENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../bestiario.html">BESTIÁRIO <span class="menu-icon" data-icon="BESTIÁRIO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../itens.html">ITENS <span class="menu-icon" data-icon="ITENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../tcg_game.html">TCG - GAME <span class="menu-icon" data-icon="TCG - GAME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="../../loja.html">LOJA <span class="menu-icon" data-icon="LOJA"></span></a></li>
+          </ul>
+      </div>
+      <span class="navTrigger">
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+      </span>
+  </div>
+</nav>
 <script src="../search.js"></script>
 
 <!-- HIBRIDO ELARA -->
@@ -168,6 +174,19 @@
 <br/>
 <br/>
 
+
+<!-- LORE (modelo Aiden) -->
+<div class="boss-description woc-lore" style="clear: both; margin: 25px 40px; background: rgba(8,0,0,.92); border: 1px solid #8b0000; border-radius: 14px; padding: 24px 28px; color: #f3e9e9; box-shadow: 0 0 18px rgba(139,0,0,.45);">
+<h2 style="font-family: 'Vollkorn SC', serif; color: #ff6b5e;">Lore de Elara</h2>
+<h2 style="font-family: 'Vollkorn SC', serif; color: #ff6b5e;">História</h2>
+<p style="font-family: 'Vollkorn SC', serif; color: #f3e9e9; line-height: 1.7;">Elara é uma híbrida de linhagem élfica e humana, criada entre as copas de Arboria e as aldeias da orla da floresta. Fala com os dois povos e pertence, teimosamente, a si mesma — o que a torna diplomata natural e alvo natural de quem prefere fronteiras simples.</p>
+<h2 style="font-family: 'Vollkorn SC', serif; color: #ff6b5e;">Curiosidades</h2>
+<p style="font-family: 'Vollkorn SC', serif; color: #f3e9e9; line-height: 1.7;">O arco dela foi feito da madeira de uma árvore que ela própria plantou em criança; Elara jura que a madeira se lembra das mãos dela e por isso nunca falha quando importa.</p>
+<h2 style="font-family: 'Vollkorn SC', serif; color: #ff6b5e;">Território</h2>
+<p style="font-family: 'Vollkorn SC', serif; color: #f3e9e9; line-height: 1.7;">O território de Elara são as florestas de Arboria, as clareiras sagradas e os caminhos de caça que só os híbridos conhecem.</p>
+<h2 style="font-family: 'Vollkorn SC', serif; color: #ff6b5e;">Gancho de campanha</h2>
+<p style="font-family: 'Vollkorn SC', serif; color: #f3e9e9; line-height: 1.7;">Numa campanha, Elara é a guia da floresta, a mediadora entre elfos e humanos ou a arqueira cuja flecha pode evitar uma guerra.</p>
+</div>
 <footer>
     <div class="footer--area">
         <div class="footer--item area1">
