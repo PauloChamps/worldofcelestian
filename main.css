@@ -1979,3 +1979,8 @@ nav .container,.nav .container{max-width:1440px;margin-left:auto!important;margi
   .nav div.logo a{width:128px;height:48px}
   .nav div.main_list{margin-left:0}
 }
+
+/* Rede de segurança responsiva: sem scroll horizontal (auditoria 2026-12-27) */
+html, body {
+    overflow-x: clip;
+}
