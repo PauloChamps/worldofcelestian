@@ -1984,3 +1984,43 @@ nav .container,.nav .container{max-width:1440px;margin-left:auto!important;margi
 html, body {
     overflow-x: clip;
 }
+
+
+/* === World of Celestian: menu responsivo funcional (27/12/2026) ===
+   Só funcionamento do menu existente; estrutura e visual mantidos. */
+@media screen and (max-width:1024px){
+  nav.nav{z-index:10000!important}
+  .nav .navTrigger{
+    display:block!important;
+    position:absolute!important;
+    top:14px!important;
+    right:18px!important;
+    bottom:auto!important;
+    width:44px!important;
+    height:44px!important;
+    margin:0!important;
+    padding:10px 7px!important;
+    box-sizing:border-box!important;
+    cursor:pointer!important;
+    pointer-events:auto!important;
+    z-index:10002!important;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .nav .navTrigger i{pointer-events:none!important}
+  .nav div.main_list{display:none!important}
+  .nav div.main_list.show_list{
+    display:block!important;
+    height:auto!important;
+    max-height:calc(100dvh - 70px)!important;
+    overflow-y:auto!important;
+    -webkit-overflow-scrolling:touch;
+  }
+  .nav div.main_list.show_list ul{
+    height:auto!important;
+    max-height:none!important;
+    padding-top:74px!important;
+    padding-bottom:16px!important;
+  }
+  .nav div.main_list.show_list ul li{margin-bottom:0!important;margin-right:0!important}
+  .nav div.main_list.show_list ul li a{padding:10px 24px!important}
+}

@@ -161,42 +161,36 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 // ================================
-// jQuery - Menu Responsivo
+// Menu Responsivo (sem depender de jQuery)
 // ================================
-$(document).ready(function () {
-    const $menu = $('.nav div.main_list');
-    const $logo = $('.nav div.logo');
-
-    $('.navTrigger').click(function () {
-        const isMobile = window.innerWidth <= 768;
-
-        if (isMobile) {
-            if ($menu.hasClass('show_list')) {
-                $logo.fadeOut(100, function () {
-                    $menu.removeClass('show_list');
-                });
-            } else {
-                $menu.addClass('show_list');
-                $logo.fadeIn(200);
-            }
-        } else {
-            $menu.toggleClass('show_list');
-        }
+document.addEventListener('DOMContentLoaded', function () {
+    var trigger = document.querySelector('.nav .navTrigger');
+    var menu = document.querySelector('.nav div.main_list');
+    if (!trigger || !menu) return;
+    trigger.setAttribute('role', 'button');
+    trigger.setAttribute('aria-label', 'Abrir menu');
+    trigger.setAttribute('aria-expanded', 'false');
+    function setOpen(open) {
+        menu.classList.toggle('show_list', open);
+        trigger.classList.toggle('active', open);
+        trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        trigger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    }
+    trigger.addEventListener('click', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        setOpen(!menu.classList.contains('show_list'));
     });
-
-    // 👉 Garante que a logo volte no desktop se redimensionar a janela
-    $(window).on('resize', function () {
-        if (window.innerWidth > 768) {
-            $logo.show();
-            $menu.removeClass('show_list');
-        } else {
-            $logo.hide();
-        }
+    menu.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 1024) setOpen(false);
     });
 });
 
 
- // ================================
+// ================================
 // COMPARTILHAR - PAGINAS ARTIGOS
 // ================================
 function sharePage() {
