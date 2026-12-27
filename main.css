@@ -2024,3 +2024,9 @@ html, body {
   .nav div.main_list.show_list ul li{margin-bottom:0!important;margin-right:0!important}
   .nav div.main_list.show_list ul li a{padding:10px 24px!important}
 }
+
+/* Menu mobile: toque atravessa as barras internas do hamburguer (27/12/2026) */
+@media screen and (max-width:1024px){
+  .nav .navTrigger{touch-action:manipulation!important}
+  .nav .navTrigger *{pointer-events:none!important}
+}

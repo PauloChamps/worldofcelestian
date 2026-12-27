@@ -162,32 +162,42 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // ================================
 // Menu Responsivo (sem depender de jQuery)
+// Delegacao de eventos: funciona mesmo se o toque cair nas barras <i>/<a>
+// dentro do hamburguer, e nao depende da ordem de carregamento.
 // ================================
-document.addEventListener('DOMContentLoaded', function () {
-    var trigger = document.querySelector('.nav .navTrigger');
-    var menu = document.querySelector('.nav div.main_list');
-    if (!trigger || !menu) return;
-    trigger.setAttribute('role', 'button');
-    trigger.setAttribute('aria-label', 'Abrir menu');
-    trigger.setAttribute('aria-expanded', 'false');
-    function setOpen(open) {
-        menu.classList.toggle('show_list', open);
-        trigger.classList.toggle('active', open);
-        trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
-        trigger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+(function () {
+    function initMenu() {
+        var trigger = document.querySelector('.nav .navTrigger');
+        var menu = document.querySelector('.nav div.main_list');
+        if (!trigger || !menu || trigger.dataset.wocMenu) return;
+        trigger.dataset.wocMenu = '1';
+        trigger.setAttribute('role', 'button');
+        trigger.setAttribute('aria-label', 'Abrir menu');
+        trigger.setAttribute('aria-expanded', 'false');
+        function setOpen(open) {
+            menu.classList.toggle('show_list', open);
+            trigger.classList.toggle('active', open);
+            trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            trigger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        }
+        document.addEventListener('click', function (event) {
+            if (event.target.closest && event.target.closest('.nav .navTrigger')) {
+                event.preventDefault();
+                setOpen(!menu.classList.contains('show_list'));
+            } else if (event.target.closest && event.target.closest('.nav div.main_list a')) {
+                setOpen(false);
+            }
+        }, true);
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 1024) setOpen(false);
+        });
     }
-    trigger.addEventListener('click', function (event) {
-        event.preventDefault();
-        event.stopPropagation();
-        setOpen(!menu.classList.contains('show_list'));
-    });
-    menu.addEventListener('click', function (event) {
-        if (event.target.closest('a')) setOpen(false);
-    });
-    window.addEventListener('resize', function () {
-        if (window.innerWidth > 1024) setOpen(false);
-    });
-});
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMenu);
+    } else {
+        initMenu();
+    }
+})();
 
 
 // ================================
