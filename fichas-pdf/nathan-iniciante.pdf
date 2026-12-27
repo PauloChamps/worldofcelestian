@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 5335 >>
+stream
+0.08 0 0 rg 0 742 595 100 re f
+BT /F2 13 Tf 1 0.75 0.35 rg 42 800 Td (WORLD OF CELESTIAN) Tj ET
+BT /F2 24 Tf 1 1 1 rg 42 772 Td (Nathan \227 Iniciante) Tj ET
+BT /F1 12 Tf 1 0.85 0.85 rg 42 752 Td (Mago humano de Sol\341ria \267 N\355vel 1 \267 Ficha Iniciante) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 716 Td (Jogador\(a\): ________________________________________     Moedas: ____________     Ess\352ncia:) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 700 Td (____________) Tj ET
+0.55 0.05 0.05 RG 1 w 42 650 511 44 re S
+BT /F2 11.5 Tf 0 0 0 rg 54 686 Td (PV 14 \(atuais: ____\)    CA 12    Iniciativa +1    Deslocamento 9 m    CD de magia 13) Tj ET
+0.97 0.94 0.94 rg 42 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 42 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 66 622 Td (FOR) Tj ET
+BT /F2 20 Tf 0 0 0 rg 68 598 Td (8) Tj ET
+BT /F2 12 Tf 0 0 0 rg 70 576 Td (-1) Tj ET
+0.97 0.94 0.94 rg 128 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 128 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 152 622 Td (DES) Tj ET
+BT /F2 20 Tf 0 0 0 rg 154 598 Td (12) Tj ET
+BT /F2 12 Tf 0 0 0 rg 156 576 Td (+1) Tj ET
+0.97 0.94 0.94 rg 214 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 214 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 238 622 Td (CON) Tj ET
+BT /F2 20 Tf 0 0 0 rg 240 598 Td (12) Tj ET
+BT /F2 12 Tf 0 0 0 rg 242 576 Td (+1) Tj ET
+0.97 0.94 0.94 rg 300 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 300 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 324 622 Td (INT) Tj ET
+BT /F2 20 Tf 0 0 0 rg 326 598 Td (16) Tj ET
+BT /F2 12 Tf 0 0 0 rg 328 576 Td (+3) Tj ET
+0.97 0.94 0.94 rg 386 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 386 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 410 622 Td (SAB) Tj ET
+BT /F2 20 Tf 0 0 0 rg 412 598 Td (13) Tj ET
+BT /F2 12 Tf 0 0 0 rg 414 576 Td (+1) Tj ET
+0.97 0.94 0.94 rg 472 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 472 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 496 622 Td (CAR) Tj ET
+BT /F2 20 Tf 0 0 0 rg 498 598 Td (10) Tj ET
+BT /F2 12 Tf 0 0 0 rg 500 576 Td (0) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 538 Td (PER\315CIAS TREINADAS) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 532 m 553 532 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 514 Td (\225 Arcanismo \267 Hist\363ria \267 Investiga\347\343o \267 Percep\347\343o \(b\363nus de treino +2\).) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 490.5 Td (ATAQUES E MAGIA DE COMBATE) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 484.5 m 553 484.5 l S
+BT /F2 10.5 Tf 0 0 0 rg 42 466.5 Td (Raio Arcano) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 466.5 Td (d20+5 \267 1d10+3 de for\347a arcana, alcance 36 m.) Tj ET
+BT /F2 10.5 Tf 0 0 0 rg 42 451.0 Td (B\341culo Arcano) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 451.0 Td (d20+1 \267 1d6-1 contundente.) Tj ET
+BT /F2 10.5 Tf 0 0 0 rg 42 435.5 Td (Escudo de Mana) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 435.5 Td (Rea\347\343o: +3 CA at\351 ao in\355cio do pr\363ximo turno, 2\327 por) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 422.0 Td (descanso longo.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 398.5 Td (HABILIDADES) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 392.5 m 553 392.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 374.5 Td (\225 Mestre das Escolas \(in\355cio\): conhece truques de duas escolas \340 escolha do jogador.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 359.0 Td (\225 Adapta\347\343o humana: repete um teste falhado por sess\343o.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 343.5 Td (\225 Olhos prateados: brilham ao conjurar \227 vantagem para intimidar quem teme magia, desvantagem) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 330.0 Td (para passar despercebido.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 306.5 Td (MAGIA) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 300.5 m 553 300.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 282.5 Td (\225 Truques: Raio Arcano, Luz, M\343o M\341gica. 1.\272 c\355rculo \(2 espa\347os\): Escudo de Mana, M\355sseis) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 269.0 Td (Arcanos, Detectar Magia.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 245.5 Td (EQUIPAMENTO) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 239.5 m 553 239.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 221.5 Td (\225 B\341culo Arcano, Grim\363rio dos Arcanos, Anel da Transmuta\347\343o, manto de viagem, bolsa de) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 208.0 Td (componentes, tinta e pergaminhos, ra\347\365es para 3 dias.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 184.5 Td (V\315NCULO, MEDO E NOTAS) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 178.5 m 553 178.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 160.5 Td (\225 V\355nculo: o conhecimento \227 cada grim\363rio perdido \351 uma ferida. Medo: descobrir que o Feiti\347o) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 147.0 Td (Supremo cobra um pre\347o que ele j\341 come\347ou a pagar sem perceber.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 131.5 Td (\225 Notas da sess\343o: ________________________________________________________________________) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 116.0 Td (\225 __________________________________________________________________________________________) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 92.5 Td (COMO USAR ESTA FICHA) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 86.5 m 553 86.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 68.5 Td (\225 Escolha uma a\347\343o por turno: conjurar, ajudar um aliado ou estudar o inimigo. Nathan \351 fr\341gil) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 55.0 Td (de perto \227 fique atr\341s dos guerreiros e gaste os espa\347os de magia nos momentos decisivos.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 42 34 Td (World of Celestian \227 ficha para imprimir em A4 ou guardar em PDF. Regras: worldofcelestian.com/paginas-rpg/livro-de-regras.html) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000005638 00000 n 
+0000005735 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5837
+%%EOF

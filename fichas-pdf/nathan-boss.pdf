@@ -1,0 +1,116 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6010 >>
+stream
+0.08 0 0 rg 0 742 595 100 re f
+BT /F2 13 Tf 1 0.75 0.35 rg 42 800 Td (WORLD OF CELESTIAN) Tj ET
+BT /F2 24 Tf 1 1 1 rg 42 772 Td (Nathan \227 BOSS) Tj ET
+BT /F1 12 Tf 1 0.85 0.85 rg 42 752 Td (Mago humano de Sol\341ria \267 N\355vel 12 \267 Ficha Boss) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 716 Td (Jogador\(a\): ________________________________________     Moedas: ____________     Ess\352ncia:) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 700 Td (____________) Tj ET
+0.55 0.05 0.05 RG 1 w 42 650 511 44 re S
+BT /F2 11.5 Tf 0 0 0 rg 54 686 Td (PV 112 \(atuais: ____\)    CA 16    Iniciativa +3    Deslocamento 9 m    CD de magia 18) Tj ET
+0.97 0.94 0.94 rg 42 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 42 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 66 622 Td (FOR) Tj ET
+BT /F2 20 Tf 0 0 0 rg 68 598 Td (12) Tj ET
+BT /F2 12 Tf 0 0 0 rg 70 576 Td (+1) Tj ET
+0.97 0.94 0.94 rg 128 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 128 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 152 622 Td (DES) Tj ET
+BT /F2 20 Tf 0 0 0 rg 154 598 Td (16) Tj ET
+BT /F2 12 Tf 0 0 0 rg 156 576 Td (+3) Tj ET
+0.97 0.94 0.94 rg 214 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 214 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 238 622 Td (CON) Tj ET
+BT /F2 20 Tf 0 0 0 rg 240 598 Td (16) Tj ET
+BT /F2 12 Tf 0 0 0 rg 242 576 Td (+3) Tj ET
+0.97 0.94 0.94 rg 300 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 300 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 324 622 Td (INT) Tj ET
+BT /F2 20 Tf 0 0 0 rg 326 598 Td (22) Tj ET
+BT /F2 12 Tf 0 0 0 rg 328 576 Td (+6) Tj ET
+0.97 0.94 0.94 rg 386 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 386 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 410 622 Td (SAB) Tj ET
+BT /F2 20 Tf 0 0 0 rg 412 598 Td (18) Tj ET
+BT /F2 12 Tf 0 0 0 rg 414 576 Td (+4) Tj ET
+0.97 0.94 0.94 rg 472 564 78 72 re f
+0.55 0.05 0.05 RG 1 w 472 564 78 72 re S
+BT /F2 11 Tf 0 0 0 rg 496 622 Td (CAR) Tj ET
+BT /F2 20 Tf 0 0 0 rg 498 598 Td (15) Tj ET
+BT /F2 12 Tf 0 0 0 rg 500 576 Td (+2) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 538 Td (PER\315CIAS TREINADAS) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 532 m 553 532 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 514 Td (\225 Arcanismo \267 Hist\363ria \267 Investiga\347\343o \267 Percep\347\343o \267 Intimida\347\343o \(b\363nus de treino +4\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 500.5 Td (Resist\352ncia lend\341ria 3\327/dia.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 477.0 Td (ATAQUES E MAGIA DE COMBATE) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 471.0 m 553 471.0 l S
+BT /F2 10.5 Tf 0 0 0 rg 42 453.0 Td (Raio Arcano) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 453.0 Td (d20+10 \267 4d10+6 de for\347a arcana, alcance 36 m \(2 ataques) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 439.5 Td (por turno\).) Tj ET
+BT /F2 10.5 Tf 0 0 0 rg 42 424.0 Td (Conhecimento Proibido) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 424.0 Td (\301rea 9 m: 8d6 de fogo, gelo ou trov\343o, CD 18 reduz a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 410.5 Td (metade; recarrega com 5-6 em d6.) Tj ET
+BT /F2 10.5 Tf 0 0 0 rg 42 395.0 Td (Drenar Vitalidade) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 395.0 Td (d20+10 \267 3d8 necr\363tico e Nathan recupera metade do dano) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 190 381.5 Td (causado.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 358.0 Td (HABILIDADES) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 352.0 m 553 352.0 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 334.0 Td (\225 A\347\365es lend\341rias \(3/turno\): mover-se sem provocar, Raio Arcano, ou erguer Escudo de Mana.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 318.5 Td (\225 Fase nova a metade dos PV: os olhos ardem em prata, invoca 2 esqueletos e o v\351u entre planos) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 305.0 Td (rasga-se \227 terreno dif\355cil arcano num raio de 9 m.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 289.5 Td (\225 Busca do Feiti\347o Supremo: se completar o ritual de 3 turnos, reescreve uma regra da cena \(o) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 276.0 Td (mestre define o limite\).) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 252.5 Td (MAGIA) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 246.5 m 553 246.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 228.5 Td (\225 Espa\347os: 1.\272\3274, 2.\272\3273, 3.\272\3273, 4.\272\3273, 5.\272\3272, 6.\272\3271. Feiti\347os assinatura: Raio Arcano, Escudo de) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 215.0 Td (Mana, Conhecimento Proibido, Necromancia, Transmuta\347\343o, Porta Dimensional.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 191.5 Td (EQUIPAMENTO) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 185.5 m 553 185.5 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 167.5 Td (\225 B\341culo Arcano, Grim\363rio dos Arcanos, Anel da Transmuta\347\343o, manto de viagem, bolsa de) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 154.0 Td (componentes, tinta e pergaminhos, ra\347\365es para 3 dias. Acrescenta: grim\363rio selado com o) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 140.5 Td (fragmento do Feiti\347o Supremo.) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 117.0 Td (V\315NCULO, MEDO E NOTAS) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 111.0 m 553 111.0 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 93.0 Td (\225 V\355nculo: o conhecimento \227 cada grim\363rio perdido \351 uma ferida. Medo: descobrir que o Feiti\347o) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 79.5 Td (Supremo cobra um pre\347o que ele j\341 come\347ou a pagar sem perceber.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 64.0 Td (\225 Notas da sess\343o: ________________________________________________________________________) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 48.5 Td (\225 __________________________________________________________________________________________) Tj ET
+BT /F2 13 Tf 0.55 0.05 0.05 rg 42 25.0 Td (COMO USAR ESTA FICHA) Tj ET
+0.55 0.05 0.05 RG 1.2 w 42 19.0 m 553 19.0 l S
+BT /F1 10.5 Tf 0 0 0 rg 42 1.0 Td (\225 Como boss: d\352 ao grupo uma via que n\343o seja s\363 dano \227 interromper o ritual, negociar) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 -12.5 Td (conhecimento, ou cobrar a d\355vida do pacto. Nathan prefere vencer pela mente: ele oferece sempre) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 42 -26.0 Td (um acordo antes do golpe final.) Tj ET
+BT /F1 8.5 Tf 0 0 0 rg 42 34 Td (World of Celestian \227 ficha para imprimir em A4 ou guardar em PDF. Regras: worldofcelestian.com/paginas-rpg/livro-de-regras.html) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000006313 00000 n 
+0000006410 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6512
+%%EOF
