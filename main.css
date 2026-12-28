@@ -2052,3 +2052,32 @@ body::before{
   min-height:calc(100lvh + 160px);
   background-color:#0d0203;
 }
+
+/* === Faixa/area branca nos cards (28/12/2026) ===
+   Causa: o Bootstrap carrega depois do main.css e poe o fundo do body
+   branco; como os cards sao transparentes, esse branco aparecia em
+   volta/abaixo da foto (e no topo da pagina, escondendo o fundo).
+   Correcao sem mexer estrutura, cards nem efeitos: body transparente
+   (fica o fundo escuro do html + imagem fixa), card/link/imagem sem
+   fundo branco e imagem em bloco a preencher a largura do card. */
+body{
+  background-color:transparent !important;
+}
+.card,
+.card-body{
+  background-color:transparent !important;
+}
+.card > a{
+  display:block;
+  line-height:0;
+  background-color:transparent;
+}
+.card img.card-img-top{
+  display:block;
+  width:100%;
+  object-fit:cover;
+  background-color:#0d0203;
+}
+.box{
+  background-color:#0d0203;
+}
