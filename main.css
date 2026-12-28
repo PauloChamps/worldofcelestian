@@ -2030,3 +2030,25 @@ html, body {
   .nav .navTrigger{touch-action:manipulation!important}
   .nav .navTrigger *{pointer-events:none!important}
 }
+
+/* === Faixa branca no mobile ao fazer scroll (28/12/2026) ===
+   Causa: o fundo era só o body::before fixo e o html nao tinha cor de
+   fundo; quando a barra do navegador mobile esconde/mostra, a area nova
+   do ecra expunha o branco padrao (overscroll/repaint).
+   Correcao sem mexer estrutura nem visual: fundo escuro consistente no
+   html, sem overscroll branco e imagem de fundo estendida alem do ecra. */
+html{
+  background-color:#0d0203;
+  color-scheme:dark;
+  overscroll-behavior-y:none;
+}
+body{
+  overscroll-behavior-y:none;
+}
+body::before{
+  top:-80px;
+  bottom:-80px;
+  height:auto;
+  min-height:calc(100lvh + 160px);
+  background-color:#0d0203;
+}
