@@ -2091,3 +2091,31 @@ body{
   margin-left:auto;
   margin-right:auto;
 }
+
+
+/* === Itens mobile: logo/menu sobrepostos e letra do card cortada (29/12/2026) ===
+   Causa letra: .woc-art tinha height:400px + aspect-ratio:8/5 da regra base,
+   forcando largura de 640px dentro de card de ~360px; letra centrada nos
+   640px aparecia a direita e cortada. Causa topo: nav fixa mobile sem
+   espacamento do conteudo e fundo transparente, logo/hamburguer por cima
+   do texto ao fazer scroll. Sem mexer estrutura/cards/efeitos. */
+.card .woc-art,.woc-art{
+  width:100% !important;
+  max-width:100% !important;
+  aspect-ratio:auto !important;
+  box-sizing:border-box;
+  text-align:center;
+}
+@media screen and (max-width:1024px){
+  nav.nav{
+    background:linear-gradient(180deg,rgba(5,0,0,.97),rgba(5,0,0,.92)) !important;
+    box-shadow:0 2px 14px rgba(0,0,0,.65);
+  }
+  main.container{
+    padding-top:88px;
+  }
+  .card .woc-art{
+    height:240px !important;
+    font-size:4.5rem !important;
+  }
+}
