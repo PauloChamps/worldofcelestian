@@ -2119,3 +2119,21 @@ body{
     font-size:4.5rem !important;
   }
 }
+
+
+/* === Menu fixo igual home + contraste (29/12/2026) ===
+   Home tem inline position:fixed;top:0 no mobile. CSS central tinha
+   position:fixed sem top/left, barra aparecia deslocada ao fazer scroll
+   nas outras paginas. Fix central mobile, sem mexer estrutura/cards. */
+@media screen and (max-width:1024px){
+  nav.nav{
+    position:fixed !important;
+    top:0 !important;
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    z-index:10000 !important;
+  }
+}
+main.container > h2, main.container > p{color:#f3e9e9}
+main.container > p a{color:#ffb3ab}
