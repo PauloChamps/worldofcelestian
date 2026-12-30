@@ -9,25 +9,25 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 4556 >>
+<< /Length 4557 >>
 stream
 0.08 0 0 rg 0 742 595 100 re f
 BT /F2 13 Tf 1 0.75 0.35 rg 42 800 Td (WORLD OF CELESTIAN) Tj ET
 BT /F2 24 Tf 1 1 1 rg 42 772 Td (Claire - Iniciante) Tj ET
 BT /F1 12 Tf 1 0.85 0.85 rg 42 752 Td (Bardo humano \267 Althara/Sol\341ria \267 N\355vel 1 \267 Ficha Iniciante) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 718 Td (Jogador\(a\): ________________________________________   Moedas: ____________   Ess\352ncia: ____________) Tj ET
-BT /F2 11 Tf 0 0 0 rg 42 700 Td (PV 20 \(atuais: ____\)   CA 12   Iniciativa 0   Deslocamento 9 m   B\363nus de treino +2) Tj ET
+BT /F2 11 Tf 0 0 0 rg 42 700 Td (PV 20 \(atuais: ____\)   CA 12   Iniciativa +1   Deslocamento 9 m   B\363nus de treino +2) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 690 Td () Tj ET
 BT /F2 11 Tf 0 0 0 rg 42 674 Td (FOR          DES          CON          INT          SAB          CAR) Tj ET
-BT /F2 14 Tf 0 0 0 rg 42 656 Td (12           10           12           12           10           14) Tj ET
-BT /F1 11 Tf 0 0 0 rg 42 640 Td (+1           0            +1           +1           0            +2) Tj ET
+BT /F2 14 Tf 0 0 0 rg 42 656 Td (14           12           12           12           10           18) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 640 Td (+2           +1           +1           +1           0            +4) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 632 Td () Tj ET
 BT /F2 12 Tf 0 0 0 rg 42 616 Td (ATAQUES E GOLPES) Tj ET
-BT /F1 11 Tf 0 0 0 rg 42 601 Td (- Balada Heroica: d20+3 \267 Uma can\347\343o que aumenta o moral dos aliados, concedendo b\364nus de) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 601 Td (- Balada Heroica: d20+6 \267 Uma can\347\343o que aumenta o moral dos aliados, concedendo b\364nus de) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 586 Td (ataque e velocidade por 2 turnos.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 42 571 Td (- Lamento Arcano: d20+3 \267 Toca uma m\372sica que causa dano m\341gico aos inimigos enquanto reduz) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 571 Td (- Lamento Arcano: d20+6 \267 Toca uma m\372sica que causa dano m\341gico aos inimigos enquanto reduz) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 556 Td (sua resist\352ncia.) Tj ET
-BT /F1 11 Tf 0 0 0 rg 42 541 Td (- Melodia Revigorante: d20+3 \267 Cura aliados pr\363ximos e remove debuffs com uma melodia suave.) Tj ET
+BT /F1 11 Tf 0 0 0 rg 42 541 Td (- Melodia Revigorante: d20+6 \267 Cura aliados pr\363ximos e remove debuffs com uma melodia suave.) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 533 Td () Tj ET
 BT /F2 12 Tf 0 0 0 rg 42 517 Td (HABILIDADES) Tj ET
 BT /F1 11 Tf 0 0 0 rg 42 502 Td (- Melodia Encantada: Claire pode tocar m\372sicas que acalmam cora\347\365es, curam ferimentos leves) Tj ET
@@ -73,10 +73,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000004859 00000 n 
-0000004956 00000 n 
+0000004860 00000 n 
+0000004957 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-5058
+5059
 %%EOF
