@@ -50,8 +50,19 @@ nav.nav{position:absolute;top:0;left:0;width:100%;z-index:1000}
 .woc-local-pin:hover{background:#ff3c00;transform:scale(1.25)}
 .woc-star-pin{font-size:26px;line-height:28px;text-align:center;color:#ffc400;text-shadow:0 0 4px #000,1px 0 0 #3a2a00,-1px 0 0 #3a2a00,0 1px 0 #3a2a00,0 -1px 0 #3a2a00,0 0 10px rgba(255,196,0,.55);cursor:pointer;transition:transform .15s}
 .woc-star-pin:hover{transform:scale(1.3)}
-.woc-niveis{margin:0 0 10px;padding:8px 10px;background:rgba(255,196,0,.08);border:1px solid rgba(255,196,0,.45);border-radius:6px}
-.woc-niveis span{display:block;font-size:14px;line-height:1.55;color:#ffe082}
+.woc-star-pin.lv1{font-size:20px;line-height:22px}
+.woc-star-pin.lv2{font-size:24px;line-height:26px;letter-spacing:1px}
+.woc-star-pin.lv3{font-size:27px;line-height:30px;letter-spacing:1px}
+.woc-sessoes{margin:0 0 4px}
+.woc-sessao-btn{display:block;margin:0 0 6px;background:#3d0a0a;color:#ffe082!important;padding:7px 10px;border:1px solid rgba(255,196,0,.4);border-radius:6px;text-decoration:none;font-size:14px}
+.woc-sessao-btn:hover{background:#8b0000;color:#fff!important}
+.woc-sessao-btn.sel{background:#8b0000;border-color:#ffc400;color:#fff!important;box-shadow:0 0 8px rgba(255,196,0,.5)}
+.woc-nivel-control{background:rgba(0,0,0,.85);color:#fff;border:1px solid #8b0000;border-radius:8px;box-shadow:0 0 15px rgba(0,0,0,.7);font-family:'Sedan SC',serif;padding:8px;text-align:center}
+.woc-nivel-titulo{font-size:12px;margin-bottom:6px;color:#ffe082}
+.woc-nivel-control button{display:block;width:100%;margin:0 0 5px;background:#1a1a1a;color:#fff;border:1px solid #555;border-radius:6px;padding:5px 8px;font-family:'Sedan SC',serif;font-size:13px;cursor:pointer}
+.woc-nivel-control button:last-child{margin-bottom:0}
+.woc-nivel-control button:hover{border-color:#ffc400}
+.woc-nivel-control button.sel{background:#8b0000;border-color:#ffc400;color:#fff}
 .texto-no-mapa{background:transparent;border:none;pointer-events:none;text-shadow:1px 1px 2px rgba(255,255,255,.65)}
 .woc-map-help{position:absolute;left:10px;bottom:12px;z-index:900;background:rgba(0,0,0,.82);color:#fff;border:1px solid #8b0000;border-radius:8px;padding:8px 12px;font-family:'Sedan SC',serif;font-size:13px;max-width:min(340px,82vw)}
 .woc-map-help a{color:#ff6b5e}
@@ -88,7 +99,7 @@ nav.nav{position:absolute;top:0;left:0;width:100%;z-index:1000}
   </div>
 </nav>
 <div id="map" role="application" aria-label="Mapa interativo de Celestian com reinos, territórios e locais"></div>
-<div class="woc-map-help">Clique num pin para ver imagem e descrição. Pins ⭐ são locais com sessões de RPG (Iniciante, Lendária e Boss). Use o <strong>Filtro</strong> para mostrar/esconder reinos, territórios e locais. <a href="reinos.html">Ver os reinos</a></div>
+<div class="woc-map-help">Clique num pin para ver imagem e descrição. Pins ⭐ são locais com sessões de RPG (Iniciante, Lendária e Boss); os botões Sessões mostram os pins por nível. Use o <strong>Filtro</strong> para mostrar/esconder reinos, territórios e locais. <a href="reinos.html">Ver os reinos</a></div>
 <noscript><p style="color:#fff;padding:110px 20px 20px">Ative o JavaScript para usar o mapa interativo, ou explore os reinos: <a href="paginas-territorios/reino-solaria.html">Solária</a> · <a href="paginas-territorios/reino-arboria.html">Arbória</a> · <a href="paginas-territorios/reino-verdanthia.html">Verdanthia</a> · <a href="paginas-territorios/reino-quimeria.html">Quiméria</a> · <a href="paginas-territorios/reino-noctharis.html">Noctharis</a> · <a href="paginas-territorios/reino-khazvarn.html">Khaz'Varn</a> · <a href="paginas-territorios/reino-gorvhaal.html">Gor'Vhaal</a> · <a href="paginas-territorios/reino-celestalis.html">Celestalis</a> · <a href="paginas-territorios/reino-sylvalis.html">Sylvalis</a> · <a href="reinos.html">Todos os reinos</a></p></noscript>
 <script>
 // Mapa de Celestian — pins: 9 reinos + 35 territórios + 115 locais = 159.
@@ -108,20 +119,43 @@ var localIcon = L.divIcon({className:'',html:'<div class="woc-local-pin"></div>'
 var estrelaIcon = L.divIcon({className:'',html:'<div class="woc-star-pin">★</div>',iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});
 var layers = {reino:L.layerGroup(),territorio:L.layerGroup(),local:L.layerGroup()};
 var markersBySlug = {};
+var starPins = [];
+var nivelAtual = 0;
 function esc(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function starIcon(n){
+  if(n===1){ return L.divIcon({className:'',html:'<div class="woc-star-pin lv1">★</div>',iconSize:[22,22],iconAnchor:[11,11],popupAnchor:[0,-10]}); }
+  if(n===2){ return L.divIcon({className:'',html:'<div class="woc-star-pin lv2">★★</div>',iconSize:[42,26],iconAnchor:[21,13],popupAnchor:[0,-11]}); }
+  if(n===3){ return L.divIcon({className:'',html:'<div class="woc-star-pin lv3">★★★</div>',iconSize:[62,30],iconAnchor:[31,15],popupAnchor:[0,-13]}); }
+  return estrelaIcon;
+}
+function starPopupHTML(p,nivel){
+  var name=p[0],img=p[3],url=p[4],desc=p[5];
+  function btn(n,stars,texto,q){
+    return '<a class="woc-sessao-btn'+(nivel===n?' sel':'')+'" href="'+esc(url)+'?sessao='+q+'">'+stars+' Sessão '+texto+'</a>';
+  }
+  return '<div class="woc-pop"><h3>⭐ '+esc(name)+'</h3>'
+    +'<img src="'+esc(img)+'" alt="'+esc(name)+'" loading="lazy" onerror="this.style.display=\'none\'" decoding="async">'
+    +'<p>'+esc(desc)+'</p>'
+    +'<div class="woc-sessoes">'
+    +btn(1,'⭐','Iniciante','iniciante')
+    +btn(2,'⭐⭐','Lendária','lendaria')
+    +btn(3,'⭐⭐⭐','Boss','boss')
+    +'</div>'
+    +'<a href="'+esc(url)+'">Explorar página</a></div>';
+}
 WOC_PINS.forEach(function(p){
   var name=p[0],lat=p[1],lng=p[2],img=p[3],url=p[4],desc=p[5],kind=p[6],slug=p[7];
   var estrela = p[8]==='estrela';
   var icon = kind==='reino'?reinoIcon:(kind==='territorio'?territorioIcon:(estrela?estrelaIcon:localIcon));
   var label = kind==='reino'?'🏰 ': (kind==='territorio'?'🧭 ':(estrela?'⭐ ':'📍 '));
-  var niveis = estrela?'<div class="woc-niveis"><span>⭐ Sessão Iniciante</span><span>⭐⭐ Sessão Lendária</span><span>⭐⭐⭐ Sessão Boss</span></div>':'';
-  var marker = L.marker([lat,lng],{icon:icon,title:name,keyboard:true})
-    .bindPopup('<div class="woc-pop"><h3>'+label+esc(name)+'</h3>'
+  var popupHTML = estrela ? starPopupHTML(p,0) : ('<div class="woc-pop"><h3>'+label+esc(name)+'</h3>'
       +'<img src="'+esc(img)+'" alt="'+esc(name)+'" loading="lazy" onerror="this.style.display=\'none\'" decoding="async">'
-      +'<p>'+esc(desc)+'</p>'+niveis+'<a href="'+esc(url)+'">Explorar página</a></div>',
-      {maxWidth:280,autoPanPadding:[20,110]});
+      +'<p>'+esc(desc)+'</p><a href="'+esc(url)+'">Explorar página</a></div>');
+  var marker = L.marker([lat,lng],{icon:icon,title:name,keyboard:true})
+    .bindPopup(popupHTML, {maxWidth:280,autoPanPadding:[20,110]});
   marker.addTo(layers[kind]);
   markersBySlug[slug]=marker;
+  if(estrela){ starPins.push({marker:marker,p:p}); }
 });
 layers.reino.addTo(map); layers.territorio.addTo(map); layers.local.addTo(map);
 L.control.layers(null,{
@@ -129,6 +163,33 @@ L.control.layers(null,{
   '🧭 Territórios (35)':layers.territorio,
   '📍 Locais (115)':layers.local
 },{position:'topleft',collapsed:true}).addTo(map);
+// Filtro por nível de sessão: transforma os pins-estrela (locais com sessões de RPG).
+function setNivel(n){
+  nivelAtual=n;
+  document.querySelectorAll('.woc-nivel-control button').forEach(function(b){
+    b.classList.toggle('sel', parseInt(b.getAttribute('data-nivel'),10)===n);
+  });
+  starPins.forEach(function(sp){
+    sp.marker.setIcon(starIcon(n));
+    sp.marker.setPopupContent(starPopupHTML(sp.p,n));
+  });
+}
+var nivelControl = L.control({position:'topleft'});
+nivelControl.onAdd=function(){
+  var div=L.DomUtil.create('div','woc-nivel-control');
+  div.innerHTML='<div class="woc-nivel-titulo">Sessões</div>'
+    +'<button type="button" data-nivel="0" class="sel">Todas</button>'
+    +'<button type="button" data-nivel="1">⭐</button>'
+    +'<button type="button" data-nivel="2">⭐⭐</button>'
+    +'<button type="button" data-nivel="3">⭐⭐⭐</button>';
+  L.DomEvent.disableClickPropagation(div);
+  L.DomEvent.disableScrollPropagation(div);
+  div.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){ setNivel(parseInt(b.getAttribute('data-nivel'),10)); });
+  });
+  return div;
+};
+nivelControl.addTo(map);
 // Rótulos: nomes dos reinos ao longe, nomes dos territórios ao aproximar.
 var kingdomLabels = WOC_KINGDOM_LABELS.map(function(l){
   return L.marker([l[1],l[2]],{interactive:false,keyboard:false,icon:L.divIcon({className:'texto-no-mapa',
