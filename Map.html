@@ -112,6 +112,7 @@ var espadaIcon = L.divIcon({className:'',html:'<div class="woc-sword-pin"><svg x
 var caveiraIcon = L.divIcon({className:'',html:'<div class="woc-skull-pin">💀</div>',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]});
 var layers = {reino:L.layerGroup(),territorio:L.layerGroup(),local:L.layerGroup(),bossfinal:L.layerGroup()};
 var markersBySlug = {};
+var espadaMarkers = [];
 function esc(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function espadaPopupHTML(p){
   var name=p[0],img=p[3],url=p[4],desc=p[5];
@@ -146,6 +147,7 @@ WOC_PINS.forEach(function(p){
   var marker = L.marker([lat,lng],{icon:icon,title:name,keyboard:true})
     .bindPopup(function(){ return caveira?caveiraPopupHTML(p):(espada?espadaPopupHTML(p):normalPopupHTML(p,label)); }, {maxWidth:280,autoPanPadding:[20,110]});
   marker.addTo(layers[kind]);
+  if(espada) espadaMarkers.push(marker);
   markersBySlug[slug]=marker;
 });
 layers.reino.addTo(map); layers.territorio.addTo(map); layers.local.addTo(map); layers.bossfinal.addTo(map);
@@ -172,6 +174,18 @@ function updateLabels(){
   territoryLabels.forEach(function(m){ if(z>-1){if(!map.hasLayer(m))m.addTo(map);} else if(map.hasLayer(m)) map.removeLayer(m); });
 }
 map.on('zoomend',updateLabels); updateLabels();
+// Locais (pins-espada): só aparecem com o zoom aproximado (um reino/território ocupa o ecrã).
+// A caixa "Locais" do Filtro continua a mandar na camada inteira: desligada, nunca aparecem;
+// ligada, aparecem apenas a partir deste zoom.
+var ESPADA_MIN_ZOOM = -0.75;
+function updateEspadas(){
+  var show = map.getZoom() >= ESPADA_MIN_ZOOM;
+  espadaMarkers.forEach(function(m){
+    if(show){ if(!layers.local.hasLayer(m)) layers.local.addLayer(m); }
+    else if(layers.local.hasLayer(m)) layers.local.removeLayer(m);
+  });
+}
+map.on('zoomend',updateEspadas); updateEspadas();
 window.addEventListener('resize',function(){map.invalidateSize();});
 window.addEventListener('orientationchange',function(){setTimeout(function(){map.invalidateSize();},250);});
 // Ligação direta: Map.html?reino=solaria ou Map.html?local=reino-arboria-ashkhor-lago-dos-ecos
