@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://ajax.googleapis.com" crossorigin><link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+<meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="logo-celestian.svg">
+    <link rel="shortcut icon" type="image/svg+xml" href="logo-celestian.svg">
+    <link rel="apple-touch-icon" href="logo-celestian.svg"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow"><meta name="googlebot" content="index, follow">
+<meta name="description" content="Kit do Jogador de World of Celestian: ficha de personagem digital guardada no navegador e rolador de dados (1d20 + modificador contra ND, vantagem/desvantagem e dados livres)."><meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://worldofcelestian.com/kit-do-jogador.html"><title>Kit do Jogador — Ficha e Dados | World of Celestian</title>
+<meta property="og:title" content="Kit do Jogador — Ficha e Dados | World of Celestian"><meta property="og:description" content="Kit do Jogador de World of Celestian: ficha de personagem digital guardada no navegador e rolador de dados (1d20 + modificador contra ND, vantagem/desvantagem e dados livres).">
+<meta property="og:image" content="https://worldofcelestian.com/Imagens_outras/imagem_rpg.jpg.webp.svg"><meta property="og:url" content="https://worldofcelestian.com/kit-do-jogador.html"><meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link href="main.css?v=20261228a" rel="stylesheet"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4434635049222289" crossorigin="anonymous"></script><style>
+.woc{color:#f3e9e9;font-family:'Sedan SC',serif}
+.woc h1,.woc h2,.woc h3{color:#fff;font-family:'Sedan SC',serif}
+.woc h2{border-bottom:2px solid #8B0000;padding-bottom:.35rem;margin-top:2.2rem}
+.woc h3{color:#ff6b4a;margin-top:1.4rem}
+.woc p,.woc li{color:#f3e9e9;font-size:1.05rem;line-height:1.75}
+.woc a{color:#ff8a70}.woc a:hover{color:#ffb59f}
+.woc .lead{font-size:1.2rem}
+.woc .box{background:rgba(0,0,0,.78);border:1px solid #8B0000;border-left:5px solid #ff3c00;border-radius:12px;padding:1.1rem 1.3rem;margin:1.2rem 0;box-shadow:0 0 14px rgba(139,0,0,.45)}
+.woc table{width:100%;border-collapse:collapse;margin:1rem 0;background:rgba(0,0,0,.75)}
+.woc th{background:#5c0000;color:#fff;padding:.6rem;border:1px solid #8B0000;text-align:left}
+.woc td{padding:.6rem;border:1px solid #5c2a2a;color:#f3e9e9;vertical-align:top}
+.woc .btn-woc{background:#000;color:#fff;border:1px solid #ff3c00;font-family:'Sedan SC',serif}
+.woc .btn-woc:hover{background:#8B0000;color:#fff}
+.woc .sheet{background:rgba(0,0,0,.85);border:2px solid #8B0000;border-radius:14px;padding:1.4rem}
+.woc .attr{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:.7rem;margin:1rem 0}
+.woc .attr div{background:#220303;border:1px solid #8B0000;border-radius:10px;text-align:center;padding:.7rem .3rem}
+.woc .attr b{display:block;font-size:1.1rem;color:#fff}
+.woc label{color:#ffb59f;font-size:.95rem;display:block;margin-bottom:.25rem}
+.woc input,.woc select,.woc textarea{background:#1a0505;color:#fff;border:1px solid #8B0000;border-radius:8px;padding:.5rem .6rem;width:100%;font-family:'Sedan SC',serif}
+.woc input:focus,.woc select:focus,.woc textarea:focus{outline:2px solid #ff3c00}
+.woc .result-big{font-size:2.6rem;color:#fff;text-align:center;line-height:1.1}
+.woc .result-sub{text-align:center;color:#ffb59f}
+.woc .dice-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.woc .die-btn{background:#220303;color:#fff;border:1px solid #ff3c00;border-radius:10px;padding:.55rem .9rem;font-family:'Sedan SC',serif;cursor:pointer}
+.woc .die-btn:hover{background:#8B0000}
+.woc .ok{color:#7dff8a}.woc .fail{color:#ff7b6b}
+.woc .stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;margin:1rem 0}
+.woc .stat-grid .cell{background:#220303;border:1px solid #8B0000;border-radius:10px;text-align:center;padding:.8rem .4rem}
+.woc .stat-grid .cell b{display:block;font-size:1.7rem;color:#fff}
+.woc .mini-btn{background:#000;color:#fff;border:1px solid #ff3c00;border-radius:8px;padding:.2rem .7rem;font-family:'Sedan SC',serif;cursor:pointer}
+.woc .mini-btn:hover{background:#8B0000}
+
+</style>
+</head><body>
+<!-- Menu Principal -->
+<nav class="nav">
+  <div class="container">
+      <div class="logo">
+        <a href="index.html" aria-label="World of Celestian"></a>
+      </div>
+      <div id="mainListDiv" class="main_list">
+          <ul class="navlinks">
+            <li class="nav-item"><a class="nav-link" href="index.html">HOME <span class="menu-icon" data-icon="HOME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="campanhas.html">CAMPANHAS <span class="menu-icon" data-icon="HQ"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="rpg.html">RPG <span class="menu-icon" data-icon="RPG"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="Map.html">MAPA DO MUNDO <span class="menu-icon" data-icon="MAPA DO MUNDO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="reinos.html">REINOS <span class="menu-icon" data-icon="REINOS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="personagens.html">PERSONAGENS <span class="menu-icon" data-icon="PERSONAGENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="bestiario.html">BESTIÁRIO <span class="menu-icon" data-icon="BESTIÁRIO"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="itens.html">ITENS <span class="menu-icon" data-icon="ITENS"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="tcg_game.html">TCG - GAME <span class="menu-icon" data-icon="TCG - GAME"></span></a></li>
+            <li class="nav-item"><a class="nav-link" href="loja.html">LOJA <span class="menu-icon" data-icon="LOJA"></span></a></li>
+          </ul>
+      </div>
+      <span class="navTrigger">
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+          <i><a href="#"></a></i>
+      </span>
+  </div>
+</nav><br/>
+
+<main class="container mt-5 woc">
+<h1 class="text-center">Kit do Jogador</h1>
+<p class="lead text-center">A sua ficha de personagem digital e o rolador de dados de Celestian, conforme o <a href="paginas-rpg/livro-de-regras.html">Livro de Regras</a>. A ficha fica <strong>guardada neste navegador</strong> — feche a página e, quando voltar, está tudo como deixou.</p>
+
+<h2>Ficha de personagem</h2>
+<div class="sheet">
+  <div class="row g-3">
+    <div class="col-md-5"><label for="f-nome">Nome</label><input id="f-nome" type="text" placeholder="Ex.: Aiden"></div>
+    <div class="col-md-3"><label for="f-reino">Reino</label><input id="f-reino" type="text" placeholder="Ex.: Solária"></div>
+    <div class="col-md-2"><label for="f-classe">Classe</label><input id="f-classe" type="text" placeholder="Ex.: Guerreiro"></div>
+    <div class="col-md-2"><label for="f-nivel">Nível</label><input id="f-nivel" type="number" min="1" max="12" value="1"></div>
+  </div>
+  <div class="attr">
+    <div><label for="f-for">Força</label><input id="f-for" type="number" min="0" max="11" value="0"></div>
+    <div><label for="f-des">Destreza</label><input id="f-des" type="number" min="0" max="11" value="0"></div>
+    <div><label for="f-int">Inteligência</label><input id="f-int" type="number" min="0" max="11" value="0"></div>
+    <div><label for="f-res">Resistência</label><input id="f-res" type="number" min="0" max="11" value="0"></div>
+    <div><label for="f-car">Carisma</label><input id="f-car" type="number" min="0" max="11" value="0"></div>
+    <div><label for="f-ca">CA (defesa)</label><input id="f-ca" type="number" min="0" max="30" value="10"></div>
+  </div>
+  <div class="row g-3 align-items-end">
+    <div class="col-md-3"><label for="f-pv">PV atual</label><input id="f-pv" type="number" min="0" max="999" value="10"></div>
+    <div class="col-md-2"><label for="f-pvmax">PV máximo</label><input id="f-pvmax" type="number" min="1" max="999" value="10"></div>
+    <div class="col-md-3">
+      <button class="mini-btn" type="button" data-adj="f-pv" data-d="-1">−1 PV</button>
+      <button class="mini-btn" type="button" data-adj="f-pv" data-d="1">+1 PV</button>
+    </div>
+    <div class="col-md-2"><label for="f-ess">Essência atual</label><input id="f-ess" type="number" min="0" max="999" value="5"></div>
+    <div class="col-md-2"><label for="f-essmax">Essência máx.</label><input id="f-essmax" type="number" min="0" max="999" value="5"></div>
+  </div>
+  <div class="row g-3 mt-1">
+    <div class="col-md-3">
+      <button class="mini-btn" type="button" data-adj="f-ess" data-d="-1">−1 Essência</button>
+      <button class="mini-btn" type="button" data-adj="f-ess" data-d="1">+1 Essência</button>
+    </div>
+    <div class="col-md-9"><label for="f-notas">Notas (itens, magias, ferimentos…)</label><textarea id="f-notas" rows="2"></textarea></div>
+  </div>
+  <p class="mt-3 mb-0"><span id="saveState" style="color:#7dff8a">Ficha guardada neste navegador.</span>
+  <button class="mini-btn float-end" type="button" id="limparBtn">Apagar ficha</button></p>
+</div>
+
+<h2>Rolador de dados</h2>
+<div class="box">
+  <h3 style="margin-top:0">Teste — 1d20 + modificador contra ND</h3>
+  <div class="row g-3">
+    <div class="col-md-3"><label for="t-mod">Modificador</label><input id="t-mod" type="number" min="-10" max="30" value="3"></div>
+    <div class="col-md-3"><label for="t-nd">ND (dificuldade)</label><input id="t-nd" type="number" min="1" max="40" value="12"></div>
+    <div class="col-md-3"><label for="t-modo">Vantagem</label>
+      <select id="t-modo">
+        <option value="normal" selected>Normal (1d20)</option>
+        <option value="vantagem">Vantagem (2d20, o melhor)</option>
+        <option value="desvantagem">Desvantagem (2d20, o pior)</option>
+      </select>
+    </div>
+    <div class="col-md-3 d-flex align-items-end"><button class="btn btn-woc w-100" type="button" id="testeBtn">🎲 Rolar Teste</button></div>
+  </div>
+  <div class="result-big mt-3" id="testeRes">—</div>
+  <p class="result-sub" id="testeDet">20 natural é sucesso crítico; 1 natural é falha crítica.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Dados livres</h3>
+  <div class="row g-3 align-items-end">
+    <div class="col-md-3"><label for="d-qty">Quantidade</label><input id="d-qty" type="number" min="1" max="20" value="1"></div>
+    <div class="col-md-9">
+      <div class="dice-row">
+        <button class="die-btn" type="button" data-die="4">d4</button>
+        <button class="die-btn" type="button" data-die="6">d6</button>
+        <button class="die-btn" type="button" data-die="8">d8</button>
+        <button class="die-btn" type="button" data-die="10">d10</button>
+        <button class="die-btn" type="button" data-die="12">d12</button>
+        <button class="die-btn" type="button" data-die="20">d20</button>
+        <button class="die-btn" type="button" data-die="100">d100</button>
+      </div>
+    </div>
+  </div>
+  <div class="result-big mt-2" id="livreRes">—</div>
+  <p class="result-sub" id="livreDet">Escolha a quantidade e toque num dado.</p>
+</div>
+<p>Para o dano das armas e magias, use a <a href="calculadora-de-dano.html">Calculadora de Dano</a>.</p>
+</main>
+<div class="text-center my-5 no-print"><a href="rpg.html" class="btn btn-dark" style="font-family:'Sedan SC';color:white;">Voltar</a></div>
+<footer class="bg-dark text-light py-3" style="background-color:rgba(0,0,0,0.5)!important;"><div class="container"><hr class="linha-rodape">
+<div class="row text-center text-md-left align-items-center">
+<div class="col-md-4 mb-4 mb-md-0 logo-container d-flex justify-content-center justify-content-md-start"><img src="Imagens_outras/001.png" alt="Logo World of Celestian" class="img-fluid" style="max-width:150px;" loading="lazy" decoding="async"></div>
+<div class="col-md-4 mb-4 mb-md-0"><p><a href="contato.html" class="text-light" style="font-family:'Sedan SC';">Contato</a> | <a href="sobre.html" class="text-light" style="font-family:'Sedan SC';">Sobre nós</a> | <a href="politica-privacidade.html" class="text-light" style="font-family:'Sedan SC';">Política de privacidade</a></p>
+<p class="m-b-footer">World of Celestian © 2025<br/>Todos os Direitos Reservados</p></div>
+<div class="col-md-4 footer-social d-flex justify-content-center justify-content-md-end flex-wrap">
+<a href="https://www.instagram.com/worldofcelestian/?igsh=cXN2NjYwenA5bGF0" class="mx-2" target="_blank" rel="noopener"><img src="Imagens_outras/00insta.png" alt="Instagram" class="social-icon" loading="lazy" decoding="async"></a>
+<a href="https://www.tiktok.com/@worldofcelestian" class="mx-2" target="_blank" rel="noopener"><img src="Imagens_outras/00tiktok.png" alt="TikTok" class="social-icon" loading="lazy" decoding="async"></a>
+<a href="https://www.youtube.com/@worldofcelestian" class="mx-2" target="_blank" rel="noopener"><img src="Imagens_outras/00youtube.png" alt="YouTube" class="social-icon" loading="lazy" decoding="async"></a>
+<a href="https://br.pinterest.com/worldofcelestian/" class="mx-2" target="_blank" rel="noopener"><img src="Imagens_outras/00pinterest.png" alt="Pinterest" class="social-icon" loading="lazy" decoding="async"></a>
+</div></div></div><hr class="linha-rodape"></footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+<script src="search.js?v=20261227c"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+(function(){
+  var KEY = 'woc_ficha_v1';
+  var FIELDS = ['f-nome','f-reino','f-classe','f-nivel','f-for','f-des','f-int','f-res','f-car','f-ca','f-pv','f-pvmax','f-ess','f-essmax','f-notas'];
+  var saveState = document.getElementById('saveState');
+  function save(){
+    var data = {};
+    FIELDS.forEach(function(id){ data[id] = document.getElementById(id).value; });
+    try { localStorage.setItem(KEY, JSON.stringify(data)); saveState.textContent = 'Ficha guardada neste navegador.'; } catch(e){}
+  }
+  function load(){
+    try {
+      var raw = localStorage.getItem(KEY); if (!raw) return;
+      var data = JSON.parse(raw);
+      FIELDS.forEach(function(id){ if (data[id] !== undefined) document.getElementById(id).value = data[id]; });
+    } catch(e){}
+  }
+  FIELDS.forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', save); el.addEventListener('change', save);
+  });
+  document.querySelectorAll('[data-adj]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-adj'));
+      var d = parseInt(btn.getAttribute('data-d'), 10);
+      var v = (parseInt(el.value, 10) || 0) + d; if (v < 0) v = 0;
+      el.value = v; save();
+    });
+  });
+  document.getElementById('limparBtn').addEventListener('click', function(){
+    if (!confirm('Apagar a ficha guardada neste navegador?')) return;
+    try { localStorage.removeItem(KEY); } catch(e){}
+    FIELDS.forEach(function(id){ document.getElementById(id).value = ''; });
+    document.getElementById('f-nivel').value = 1;
+    saveState.textContent = 'Ficha apagada.';
+  });
+  load();
+
+  function roll(d){ return 1 + Math.floor(Math.random() * d); }
+  document.getElementById('testeBtn').addEventListener('click', function(){
+    var modv = parseInt(document.getElementById('t-mod').value, 10); if (isNaN(modv)) modv = 0;
+    var nd = parseInt(document.getElementById('t-nd').value, 10); if (isNaN(nd)) nd = 12;
+    var modo = document.getElementById('t-modo').value;
+    var rolls = [roll(20)], used = rolls[0];
+    if (modo !== 'normal'){ rolls.push(roll(20)); used = (modo === 'vantagem') ? Math.max(rolls[0], rolls[1]) : Math.min(rolls[0], rolls[1]); }
+    var total = used + modv;
+    var resEl = document.getElementById('testeRes'), detEl = document.getElementById('testeDet');
+    var crit = (used === 20), fumble = (used === 1);
+    var ok = crit || (!fumble && total >= nd);
+    resEl.innerHTML = total + ' — <span class="' + (ok ? 'ok' : 'fail') + '">' + (crit ? 'SUCESSO CRÍTICO!' : fumble ? 'FALHA CRÍTICA!' : ok ? 'SUCESSO' : 'FALHA') + '</span>';
+    detEl.textContent = 'd20: [' + rolls.join(', ') + ']' + (modo !== 'normal' ? ' → usado ' + used : '') + ' ' + (modv >= 0 ? '+' : '−') + ' ' + Math.abs(modv) + ' = ' + total + ' contra ND ' + nd;
+  });
+  var qty = document.getElementById('d-qty');
+  document.querySelectorAll('[data-die]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var d = parseInt(btn.getAttribute('data-die'), 10);
+      var n = Math.max(1, Math.min(20, parseInt(qty.value, 10) || 1));
+      var rolls = [], sum = 0;
+      for (var i = 0; i < n; i++){ var r = roll(d); rolls.push(r); sum += r; }
+      document.getElementById('livreRes').textContent = sum;
+      document.getElementById('livreDet').textContent = n + 'd' + d + ': [' + rolls.join(' + ') + '] = ' + sum;
+    });
+  });
+})();
+</script>
+
+</body></html>
